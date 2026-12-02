@@ -68,7 +68,12 @@
       }
     }
 
-    .chroma-key {
+    /* Blend mode untuk latar hijau terang (#00FF00) dan latar hitam */
+    .blend-green {
+      mix-blend-mode: darken;
+    }
+
+    .blend-black {
       mix-blend-mode: lighten;
     }
 
@@ -288,6 +293,7 @@
       height: auto;
       margin: 0 auto 0.75rem;
       display: none;
+      border-radius: 14px;
       animation: blorongMove 4.5s ease-in-out infinite;
     }
 
@@ -364,6 +370,25 @@
     .card p {
       color: var(--text-muted);
       font-size: 0.93rem;
+    }
+
+    .logo-banner {
+      margin-top: 1.5rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 1.5rem;
+      text-align: center;
+      display: none;
+    }
+
+    .logo-banner img {
+      max-width: 100%;
+      width: 520px;
+      height: auto;
+      margin: 0 auto;
+      display: block;
+      animation: blorongMove 4.2s ease-in-out infinite;
     }
 
     /* Kontak & Form */
@@ -519,7 +544,7 @@
   <header>
     <div class="nav-container">
       <a href="#" class="brand-mark">
-        <img src="1000195847.png" alt="Logo Blorong" class="brand-mini-img chroma-key" id="navLogoImg" />
+        <img src="1000195847_2.png" alt="Logo Blorong" class="brand-mini-img blend-green" id="navLogoImg" />
         <div class="brand-text">
           <strong>BLORONG</strong>
           <span>Seni Bantengan Kreasi</span>
@@ -538,10 +563,10 @@
       <div>
         <div class="badge-loc">📍 Mbendo • Sukolilo • Njabung</div>
 
-        <!-- Tulisan BLORONG bergerak-gerak (otomatis tampil) -->
+        <!-- Tulisan BLORONG bergerak-gerak -->
         <div class="blorong-stage" id="blorongStage" title="Ketuk untuk ubah kecepatan gerak">
           <div class="blorong-animated-text">BLORONG</div>
-          <img src="1000195847.png" alt="Tulisan Blorong" class="blorong-hero-img chroma-key" id="heroBlorongImg" />
+          <img src="1000195847_2.png" alt="Tulisan Blorong" class="blorong-hero-img blend-green" id="heroBlorongImg" />
         </div>
 
         <h1 class="hero-title">Seni Bantengan Kreasi <span>Blorong</span></h1>
@@ -573,7 +598,7 @@
       </div>
 
       <div class="emblem-card">
-        <img src="1000225831.png" alt="Emblem Blorong" class="emblem-img chroma-key" id="emblemImg" />
+        <img src="1000225831_2.png" alt="Emblem Seni Bantengan Kreasi Blorong" class="emblem-img" id="emblemImg" />
         <div class="emblem-badge">BLORONG • KREASI</div>
         <div class="emblem-caption">SENI BANTENGAN KREASI BLORONG • MBENDO SUKOLILO NJABUNG</div>
       </div>
@@ -585,6 +610,10 @@
       <p class="section-subtitle">
         Menghadirkan pertunjukan seni Bantengan yang bersemangat, terkoordinasi, dan penuh nuansa tradisi Jawa Timur.
       </p>
+
+      <div class="logo-banner" id="logoBannerBox">
+        <img src="1000225814_2.jpg" alt="Logo Kaligrafi Seni Bantengan Blorong" class="blend-black" id="bannerLogoImg" />
+      </div>
 
       <div class="grid-3">
         <div class="card">
@@ -698,29 +727,36 @@
   </footer>
 
   <script>
-    // Tampilkan gambar hanya jika file gambar benar-benar ada di repo
-    function enableIfLoaded(imgEl, hideEl) {
+    function enableIfLoaded(imgEl, hideEl, showContainerEl) {
       if (!imgEl) return;
       imgEl.addEventListener('load', () => {
         imgEl.style.display = 'block';
         if (hideEl) hideEl.style.display = 'none';
+        if (showContainerEl) showContainerEl.style.display = 'block';
       });
       imgEl.addEventListener('error', () => {
         imgEl.style.display = 'none';
+        if (showContainerEl) showContainerEl.style.display = 'none';
       });
     }
 
-    enableIfLoaded(document.getElementById('navLogoImg'), null);
+    enableIfLoaded(document.getElementById('navLogoImg'), null, null);
     enableIfLoaded(
       document.getElementById('heroBlorongImg'),
-      document.querySelector('.blorong-animated-text')
+      document.querySelector('.blorong-animated-text'),
+      null
     );
     enableIfLoaded(
       document.getElementById('emblemImg'),
-      document.querySelector('.emblem-badge')
+      document.querySelector('.emblem-badge'),
+      null
+    );
+    enableIfLoaded(
+      document.getElementById('bannerLogoImg'),
+      null,
+      document.getElementById('logoBannerBox')
     );
 
-    // Ubah kecepatan gerak tulisan BLORONG saat diketuk
     const blorongStage = document.getElementById('blorongStage');
     let ngebut = false;
     blorongStage.addEventListener('click', () => {
@@ -731,7 +767,6 @@
       });
     });
 
-    // Salin nomor WhatsApp admin
     const copyBtn = document.getElementById('copyBtn');
     const waNumber = document.getElementById('waNumber').textContent.trim();
     copyBtn.addEventListener('click', async () => {
@@ -751,7 +786,6 @@
       }, 2000);
     });
 
-    // Kirim form booking ke WhatsApp +62 856-0636-6905
     document.getElementById('bookingForm').addEventListener('submit', (e) => {
       e.preventDefault();
       const nama = document.getElementById('nama').value.trim();
