@@ -4,36 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Seni Bantengan Kreasi Blorong | Mbendo Sukolilo Njabung</title>
-
-  <meta
-    name="description"
-    content="Seni Bantengan Kreasi Blorong dari Mbendo, Sukolilo, Njabung. Melayani job pentas, hajatan, karnaval, bersih desa dan acara budaya."
-  >
+  <title>Seni Bantengan Kreasi Blorong</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
-
     :root {
-      --black: #050706;
-      --dark: #0a0d0b;
-      --dark-2: #111612;
-      --gold: #f4b928;
-      --gold-light: #ffe38a;
-      --gold-dark: #a86608;
-      --green: #18d86b;
-      --green-dark: #0b9d48;
-      --cyan: #20dfff;
-      --white: #f7f8f6;
-      --muted: #a8b0aa;
-      --line: rgba(244, 185, 40, .22);
+      --bg: #070908;
+      --card: #0d120f;
+      --gold: #f5b727;
+      --gold2: #ffd95e;
+      --text: #f5f7f6;
+      --muted: #a7b0aa;
+      --border: rgba(245,183,39,.25);
+      --green: #20d866;
     }
 
     * {
@@ -47,260 +34,95 @@
     }
 
     body {
-      font-family: "Plus Jakarta Sans", sans-serif;
-      color: var(--white);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--text);
       background:
-        radial-gradient(
-          circle at 50% -10%,
-          rgba(244, 185, 40, .18),
-          transparent 42%
-        ),
-        radial-gradient(
-          circle at 90% 40%,
-          rgba(32, 223, 255, .06),
-          transparent 30%
-        ),
-        linear-gradient(
-          180deg,
-          #050706 0%,
-          #0a0e0b 45%,
-          #050706 100%
-        );
-
+        radial-gradient(circle at 50% 0%, rgba(245,183,39,.14), transparent 42%),
+        radial-gradient(circle at 80% 35%, rgba(0,255,180,.06), transparent 40%),
+        #070908;
       overflow-x: hidden;
-      line-height: 1.6;
     }
-
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
-
-    img {
-      max-width: 100%;
-    }
-
-    button,
-    input,
-    textarea,
-    select {
-      font-family: inherit;
-    }
-
-    /* =========================
-       BACKGROUND EFFECT
-    ========================= */
-
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-
-      background-image:
-        linear-gradient(
-          rgba(255,255,255,.018) 1px,
-          transparent 1px
-        ),
-        linear-gradient(
-          90deg,
-          rgba(255,255,255,.018) 1px,
-          transparent 1px
-        );
-
-      background-size: 42px 42px;
-      mask-image: linear-gradient(
-        to bottom,
-        black,
-        transparent 80%
-      );
-
-      z-index: -1;
-    }
-
-    .glow {
-      position: absolute;
-      width: 350px;
-      height: 350px;
-      background: rgba(244,185,40,.08);
-      filter: blur(100px);
-      border-radius: 50%;
-      pointer-events: none;
-    }
-
-    .glow-1 {
-      top: 100px;
-      left: -150px;
-    }
-
-    .glow-2 {
-      top: 700px;
-      right: -180px;
-      background: rgba(32,223,255,.06);
-    }
-
-    /* =========================
-       NAVBAR
-    ========================= */
 
     header {
       position: sticky;
       top: 0;
-      z-index: 1000;
-
-      background: rgba(5,7,6,.82);
+      z-index: 100;
+      background: rgba(5,7,6,.88);
       backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-
-      border-bottom: 1px solid rgba(244,185,40,.16);
+      border-bottom: 1px solid var(--border);
     }
 
-    .navbar {
-      width: min(1180px, 92%);
+    .nav {
+      max-width: 1150px;
       margin: auto;
-
-      min-height: 74px;
-
+      padding: 14px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-
-      gap: 20px;
+      gap: 15px;
     }
 
     .brand {
       display: flex;
       align-items: center;
       gap: 12px;
+      text-decoration: none;
+      color: white;
     }
 
-    .brand-logo {
-      width: 48px;
-      height: 48px;
+    /* LOGO HEADER */
+    .brand img {
+      width: 52px;
+      height: 52px;
       object-fit: contain;
-
-      filter:
-        drop-shadow(0 0 12px rgba(244,185,40,.25));
+      display: block;
     }
 
-    .brand-name {
-      font-family: "Cinzel", serif;
-      font-weight: 800;
-      color: var(--gold-light);
+    .brand-title {
+      font-family: 'Cinzel Decorative', serif;
+      color: var(--gold2);
       font-size: 18px;
-      letter-spacing: .08em;
+      font-weight: 900;
     }
 
     .brand-sub {
-      color: #8f9891;
+      color: #9da69f;
       font-size: 10px;
-      letter-spacing: .13em;
-      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-top: 2px;
     }
 
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-    }
-
-    nav a {
-      color: #adb5af;
-      font-size: 13px;
-      font-weight: 700;
-
-      transition: .2s;
-    }
-
-    nav a:hover {
-      color: var(--gold-light);
-    }
-
-    .nav-button {
-      padding: 11px 18px;
-
+    .nav-btn {
+      text-decoration: none;
+      color: #080a08;
+      background: linear-gradient(135deg,#ffd95e,#e99b09);
+      padding: 13px 20px;
       border-radius: 999px;
-
-      color: #080a08 !important;
-
-      background:
-        linear-gradient(
-          135deg,
-          #ffe28a,
-          #f4b928 50%,
-          #d98d0d
-        );
-
-      box-shadow:
-        0 8px 28px rgba(244,185,40,.18);
+      font-weight: 800;
+      box-shadow: 0 8px 30px rgba(245,183,39,.2);
+      white-space: nowrap;
     }
-
-    /* =========================
-       HERO
-    ========================= */
 
     .hero {
-      width: min(1180px, 92%);
+      max-width: 1150px;
       margin: auto;
-
-      min-height: 760px;
-
-      display: grid;
-      grid-template-columns: 1fr .9fr;
-
-      align-items: center;
-      gap: 55px;
-
-      padding: 80px 0 90px;
-
-      position: relative;
+      padding: 55px 20px 30px;
+      text-align: center;
     }
 
-    .hero-content {
-      position: relative;
-      z-index: 2;
-    }
-
-    .location-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-
-      padding: 9px 15px;
-
-      border: 1px solid var(--line);
-      border-radius: 999px;
-
-      color: var(--gold-light);
-
-      background:
-        rgba(244,185,40,.08);
-
-      font-size: 11px;
-      font-weight: 800;
-
-      letter-spacing: .08em;
-      text-transform: uppercase;
-
-      margin-bottom: 25px;
-    }
-
-    .location-dot {
-      color: #ff5757;
-    }
-
-    .hero-logo {
-      width: min(100%, 620px);
-
+    /* LOGO UTAMA */
+    .main-logo {
+      width: min(100%, 650px);
+      max-height: 480px;
+      object-fit: contain;
       display: block;
-
-      margin-left: -18px;
+      margin: 0 auto 28px;
 
       filter:
-        drop-shadow(0 15px 35px rgba(244,185,40,.20))
-        drop-shadow(0 0 18px rgba(0,0,0,.8));
+        drop-shadow(0 15px 35px rgba(0,0,0,.8))
+        drop-shadow(0 0 25px rgba(245,183,39,.18));
 
-      animation: floating 5s ease-in-out infinite;
+      animation: floating 4s ease-in-out infinite;
     }
 
     @keyframes floating {
@@ -309,1710 +131,482 @@
       }
 
       50% {
-        transform: translateY(-8px);
+        transform: translateY(-7px);
       }
     }
 
-    .hero-title {
-      margin-top: 10px;
-
-      font-family: "Cinzel", serif;
-
-      font-size: clamp(
-        26px,
-        4vw,
-        48px
-      );
-
-      line-height: 1.08;
-
-      letter-spacing: -.02em;
+    .location {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(245,183,39,.08);
+      color: var(--gold2);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 22px;
     }
 
-    .hero-title span {
-      color: var(--gold-light);
+    .hero h1 {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: clamp(25px,5vw,48px);
+      line-height: 1.2;
+      margin-bottom: 18px;
     }
 
-    .hero-description {
-      max-width: 620px;
+    .hero h1 span {
+      color: var(--gold2);
+    }
 
+    .hero p {
+      max-width: 720px;
+      margin: auto;
       color: var(--muted);
-
-      margin-top: 20px;
-
       font-size: 15px;
-
       line-height: 1.9;
     }
 
-    .hero-buttons {
-      display: flex;
-      flex-wrap: wrap;
-
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      max-width: 850px;
+      margin: 30px auto 0;
       gap: 12px;
-
-      margin-top: 30px;
     }
 
-    .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-
-      min-height: 50px;
-
-      padding: 0 21px;
-
-      border-radius: 13px;
-
-      font-size: 13px;
-      font-weight: 800;
-
-      transition:
-        transform .2s,
-        box-shadow .2s,
-        border-color .2s;
-    }
-
-    .button:hover {
-      transform: translateY(-3px);
-    }
-
-    .button-wa {
-      color: #061008;
-
-      background:
-        linear-gradient(
-          135deg,
-          #45f58b,
-          #14c962
-        );
-
-      box-shadow:
-        0 12px 32px rgba(24,216,107,.20);
-    }
-
-    .button-gold {
-      color: #0b0904;
-
-      background:
-        linear-gradient(
-          135deg,
-          #ffe48e,
-          #f4b928
-        );
-
-      box-shadow:
-        0 12px 32px rgba(244,185,40,.18);
-    }
-
-    .button-outline {
-      color: var(--white);
-
-      border: 1px solid rgba(255,255,255,.14);
-
-      background:
-        rgba(255,255,255,.035);
-    }
-
-    .button-outline:hover {
-      border-color: var(--gold);
-    }
-
-    /* =========================
-       HERO IMAGE CARD
-    ========================= */
-
-    .hero-visual {
-      position: relative;
-
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    .image-card {
-      width: 100%;
-      max-width: 490px;
-
-      padding: 15px;
-
-      border-radius: 30px;
-
-      background:
-        linear-gradient(
-          145deg,
-          rgba(244,185,40,.25),
-          rgba(255,255,255,.03) 35%,
-          rgba(255,255,255,.02)
-        );
-
-      border: 1px solid rgba(244,185,40,.28);
-
-      box-shadow:
-        0 30px 80px rgba(0,0,0,.6);
-    }
-
-    .image-card-inner {
-      overflow: hidden;
-
-      border-radius: 20px;
-
-      background:
-        #090c0a;
-    }
-
-    .main-emblem {
-      width: 100%;
-      display: block;
-
-      transition: transform .5s ease;
-    }
-
-    .image-card:hover .main-emblem {
-      transform: scale(1.025);
-    }
-
-    .image-label {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-
-      padding: 14px 5px 2px;
-
-      font-size: 10px;
-      font-weight: 800;
-
-      letter-spacing: .1em;
-      color: var(--gold-light);
-
-      text-transform: uppercase;
-    }
-
-    /* =========================
-       STATS
-    ========================= */
-
-    .stats {
-      width: min(1000px, 90%);
-      margin: -30px auto 0;
-
-      position: relative;
-      z-index: 5;
-
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-
-      border:
-        1px solid rgba(244,185,40,.18);
-
-      border-radius: 20px;
-
-      background:
-        rgba(10,14,11,.85);
-
-      backdrop-filter: blur(14px);
-
-      overflow: hidden;
-    }
-
-    .stat {
-      padding: 25px;
-
-      text-align: center;
-
-      border-right:
-        1px solid rgba(244,185,40,.12);
-    }
-
-    .stat:last-child {
-      border-right: 0;
-    }
-
-    .stat-number {
-      color: var(--gold-light);
-
-      font-family: "Cinzel", serif;
-
-      font-size: 24px;
-      font-weight: 800;
-    }
-
-    .stat-label {
-      color: #89928b;
-
-      font-size: 11px;
-
-      margin-top: 3px;
-    }
-
-    /* =========================
-       SECTION
-    ========================= */
-
-    section {
-      width: min(1180px, 92%);
-      margin: auto;
-
-      padding: 100px 0;
-    }
-
-    .section-header {
-      max-width: 700px;
-
-      margin-bottom: 40px;
-    }
-
-    .section-kicker {
-      display: inline-block;
-
-      color: var(--cyan);
-
-      font-size: 11px;
-      font-weight: 800;
-
-      letter-spacing: .15em;
-
-      text-transform: uppercase;
-
-      margin-bottom: 9px;
-    }
-
-    .section-title {
-      font-family: "Cinzel", serif;
-
-      font-size: clamp(
-        27px,
-        4vw,
-        43px
-      );
-
-      line-height: 1.15;
-    }
-
-    .section-title span {
-      color: var(--gold-light);
-    }
-
-    .section-description {
-      color: var(--muted);
-
-      margin-top: 13px;
-
-      max-width: 650px;
-
-      font-size: 14px;
-    }
-
-    /* =========================
-       LOGO SHOWCASE
-    ========================= */
-
-    .logo-showcase {
-      display: grid;
-
-      grid-template-columns:
-        1.1fr .9fr;
-
-      gap: 20px;
-    }
-
-    .logo-panel {
-      position: relative;
-
-      overflow: hidden;
-
-      min-height: 270px;
-
-      border-radius: 24px;
-
-      border:
-        1px solid rgba(244,185,40,.20);
-
-      background:
-        radial-gradient(
-          circle at center,
-          rgba(244,185,40,.08),
-          transparent 60%
-        ),
-        #090c0a;
-
+    .btn {
+      min-height: 58px;
       display: flex;
       align-items: center;
       justify-content: center;
-
-      padding: 25px;
-    }
-
-    .logo-panel::after {
-      content: "";
-
-      position: absolute;
-      inset: 0;
-
-      background:
-        linear-gradient(
-          135deg,
-          transparent 40%,
-          rgba(255,255,255,.035),
-          transparent 60%
-        );
-
-      transform: translateX(-100%);
-      transition: .7s;
-    }
-
-    .logo-panel:hover::after {
-      transform: translateX(100%);
-    }
-
-    .logo-panel img {
-      max-height: 300px;
-      width: 100%;
-      object-fit: contain;
-
-      position: relative;
-      z-index: 2;
-
-      filter:
-        drop-shadow(0 12px 25px rgba(0,0,0,.6));
-    }
-
-    .logo-panel.small img {
-      max-height: 180px;
-    }
-
-    /* =========================
-       SERVICE CARDS
-    ========================= */
-
-    .services {
-      display: grid;
-
-      grid-template-columns:
-        repeat(3, 1fr);
-
-      gap: 17px;
-    }
-
-    .service-card {
-      padding: 27px;
-
-      border:
-        1px solid rgba(244,185,40,.14);
-
-      border-radius: 20px;
-
-      background:
-        linear-gradient(
-          145deg,
-          rgba(20,26,22,.95),
-          rgba(8,11,9,.95)
-        );
-
-      transition:
-        transform .25s,
-        border-color .25s,
-        box-shadow .25s;
-    }
-
-    .service-card:hover {
-      transform: translateY(-7px);
-
-      border-color:
-        rgba(244,185,40,.45);
-
-      box-shadow:
-        0 20px 50px rgba(0,0,0,.35);
-    }
-
-    .service-icon {
-      width: 48px;
-      height: 48px;
-
-      display: flex;
-      align-items: center;
-      justify-content: center;
-
-      border-radius: 14px;
-
-      background:
-        rgba(244,185,40,.09);
-
-      border:
-        1px solid rgba(244,185,40,.18);
-
-      font-size: 21px;
-
-      margin-bottom: 20px;
-    }
-
-    .service-card h3 {
-      color: var(--gold-light);
-
-      font-family: "Cinzel", serif;
-
-      font-size: 18px;
-
-      margin-bottom: 8px;
-    }
-
-    .service-card p {
-      color: var(--muted);
-
-      font-size: 13px;
-
-      line-height: 1.8;
-    }
-
-    /* =========================
-       BOOKING
-    ========================= */
-
-    .booking {
-      display: grid;
-
-      grid-template-columns:
-        .85fr 1.15fr;
-
-      gap: 25px;
-    }
-
-    .booking-info,
-    .booking-form {
-      padding: 32px;
-
-      border-radius: 24px;
-
-      border:
-        1px solid rgba(244,185,40,.17);
-
-      background:
-        rgba(10,14,11,.86);
-    }
-
-    .booking-info {
-      background:
-        radial-gradient(
-          circle at top left,
-          rgba(244,185,40,.10),
-          transparent 55%
-        ),
-        rgba(10,14,11,.86);
-    }
-
-    .booking-info h3 {
-      font-family: "Cinzel", serif;
-
-      font-size: 25px;
-
-      color: var(--gold-light);
-
-      margin-bottom: 12px;
-    }
-
-    .booking-info p {
-      color: var(--muted);
-
-      font-size: 13px;
-
-      line-height: 1.8;
-    }
-
-    .wa-number {
-      margin: 25px 0;
-
-      padding: 16px;
-
       border-radius: 15px;
-
-      background:
-        rgba(24,216,107,.06);
-
-      border:
-        1px dashed rgba(24,216,107,.35);
-    }
-
-    .wa-number small {
-      display: block;
-
-      color: #89928b;
-
-      font-size: 10px;
-
-      text-transform: uppercase;
-
-      letter-spacing: .1em;
-    }
-
-    .wa-number strong {
-      display: block;
-
-      color: #42ed87;
-
-      font-size: 20px;
-
-      margin-top: 4px;
-    }
-
-    .form-row {
-      display: grid;
-
-      grid-template-columns:
-        1fr 1fr;
-
-      gap: 14px;
-    }
-
-    .form-group {
-      margin-bottom: 15px;
-    }
-
-    label {
-      display: block;
-
-      color: #c8cec9;
-
-      font-size: 11px;
-
-      font-weight: 700;
-
-      margin-bottom: 7px;
-    }
-
-    input,
-    select,
-    textarea {
-      width: 100%;
-
-      color: var(--white);
-
-      background: #080b09;
-
-      border:
-        1px solid rgba(255,255,255,.12);
-
-      border-radius: 12px;
-
-      padding: 13px 14px;
-
-      outline: none;
-
-      font-size: 13px;
-
+      text-decoration: none;
+      font-weight: 800;
       transition: .2s;
     }
 
-    textarea {
-      min-height: 100px;
-
-      resize: vertical;
+    .btn:hover {
+      transform: translateY(-3px);
     }
 
-    input:focus,
-    select:focus,
-    textarea:focus {
-      border-color:
-        rgba(244,185,40,.65);
-
-      box-shadow:
-        0 0 0 3px rgba(244,185,40,.07);
+    .wa {
+      background: linear-gradient(135deg,#25d366,#16b957);
+      color: #061009;
+      box-shadow: 0 10px 30px rgba(37,211,102,.22);
     }
 
-    .submit {
-      width: 100%;
-
-      border: 0;
-
-      cursor: pointer;
-
-      margin-top: 5px;
+    .maps {
+      background: linear-gradient(135deg,#ffd95e,#eaa20d);
+      color: #111006;
+      box-shadow: 0 10px 30px rgba(245,183,39,.18);
     }
 
-    /* =========================
-       LOCATION
-    ========================= */
-
-    .location {
-      display: grid;
-
-      grid-template-columns:
-        1fr .8fr;
-
-      gap: 20px;
-
-      align-items: stretch;
+    .form {
+      background: rgba(255,255,255,.025);
+      color: white;
+      border: 1px solid var(--border);
     }
 
-    .location-card {
-      padding: 35px;
-
-      border-radius: 24px;
-
-      border:
-        1px solid rgba(244,185,40,.18);
-
-      background:
-        linear-gradient(
-          145deg,
-          rgba(18,24,20,.95),
-          rgba(7,10,8,.95)
-        );
+    section {
+      max-width: 1150px;
+      margin: auto;
+      padding: 75px 20px;
     }
 
-    .location-card h3 {
-      font-family: "Cinzel", serif;
-
-      font-size: 26px;
-
-      color: var(--gold-light);
-    }
-
-    .location-card p {
-      color: var(--muted);
-
-      font-size: 13px;
-
-      margin-top: 8px;
-    }
-
-    .location-address {
-      margin-top: 22px;
-
-      padding: 15px;
-
-      border-radius: 13px;
-
-      background:
-        rgba(244,185,40,.06);
-
-      border:
-        1px solid rgba(244,185,40,.12);
-
-      color: #d8ddd9;
-
+    .tag {
+      color: #21d4fd;
       font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
     }
 
-    .location-image {
-      border-radius: 24px;
+    .section-title {
+      font-family: 'Cinzel Decorative',serif;
+      font-size: clamp(24px,4vw,38px);
+      margin-bottom: 12px;
+    }
 
-      min-height: 260px;
+    .section-desc {
+      color: var(--muted);
+      max-width: 700px;
+      line-height: 1.8;
+    }
 
-      display: flex;
-      align-items: center;
-      justify-content: center;
-
+    /* EMBLEM */
+    .emblem-card {
+      margin-top: 35px;
+      padding: 25px;
+      border-radius: 25px;
+      background: linear-gradient(145deg,#111711,#090c0a);
+      border: 1px solid var(--border);
+      text-align: center;
       overflow: hidden;
-
-      border:
-        1px solid rgba(244,185,40,.18);
-
-      background:
-        #080b09;
     }
 
-    .location-image img {
-      width: 100%;
-      height: 100%;
-
+    .emblem-card img {
+      width: min(100%,500px);
+      max-height: 500px;
       object-fit: contain;
+      display: block;
+      margin: auto;
+      filter: drop-shadow(0 15px 35px rgba(0,0,0,.7));
     }
 
-    /* =========================
-       FOOTER
-    ========================= */
+    .emblem-text {
+      margin-top: 15px;
+      color: var(--gold2);
+      font-family: 'Cinzel Decorative',serif;
+      font-size: 18px;
+    }
+
+    .cards {
+      margin-top: 30px;
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 18px;
+    }
+
+    .card {
+      padding: 25px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+    }
+
+    .card h3 {
+      color: var(--gold2);
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    /* BANNER LOGO */
+    .banner {
+      margin-top: 35px;
+      padding: 20px;
+      background: #050605;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      text-align: center;
+    }
+
+    .banner img {
+      width: min(100%,900px);
+      max-height: 300px;
+      object-fit: contain;
+      display: block;
+      margin: auto;
+    }
+
+    .contact {
+      max-width: 750px;
+      margin: 30px auto 0;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px;
+    }
+
+    .number {
+      margin: 15px 0;
+      padding: 16px;
+      border-radius: 14px;
+      background: rgba(245,183,39,.08);
+      border: 1px dashed rgba(245,183,39,.4);
+      color: var(--gold2);
+      font-size: 20px;
+      font-weight: 800;
+      text-align: center;
+    }
 
     footer {
-      border-top:
-        1px solid rgba(244,185,40,.14);
-
-      padding: 40px 20px 90px;
-
+      border-top: 1px solid var(--border);
       text-align: center;
-
-      color: #7e8780;
-
-      font-size: 11px;
+      color: #8e9891;
+      padding: 35px 20px;
+      font-size: 13px;
     }
-
-    .footer-logo {
-      width: 120px;
-
-      margin-bottom: 15px;
-
-      filter:
-        drop-shadow(0 8px 20px rgba(244,185,40,.15));
-    }
-
-    .footer-title {
-      color: var(--gold-light);
-
-      font-family: "Cinzel", serif;
-
-      font-size: 17px;
-
-      margin-bottom: 4px;
-    }
-
-    /* =========================
-       FLOATING WA
-    ========================= */
 
     .floating-wa {
       position: fixed;
-
-      right: 20px;
-      bottom: 20px;
-
-      z-index: 999;
-
-      display: flex;
-      align-items: center;
-      gap: 8px;
-
-      padding: 14px 18px;
-
+      right: 18px;
+      bottom: 18px;
+      z-index: 90;
+      padding: 15px 22px;
       border-radius: 999px;
-
-      color: #061008;
-
-      background:
-        linear-gradient(
-          135deg,
-          #43ef89,
-          #13c861
-        );
-
-      font-size: 12px;
+      background: #20d866;
+      color: #061009;
+      text-decoration: none;
       font-weight: 900;
-
-      box-shadow:
-        0 12px 35px rgba(24,216,107,.35);
-
-      animation:
-        waPulse 2.5s infinite;
+      box-shadow: 0 10px 35px rgba(37,211,102,.35);
     }
 
-    @keyframes waPulse {
-      0%,100% {
-        box-shadow:
-          0 12px 35px rgba(24,216,107,.25);
+    @media(max-width:800px) {
+      .buttons,
+      .cards {
+        grid-template-columns: 1fr;
       }
-
-      50% {
-        box-shadow:
-          0 12px 45px rgba(24,216,107,.5);
-      }
-    }
-
-    /* =========================
-       RESPONSIVE
-    ========================= */
-
-    @media (max-width: 900px) {
 
       .hero {
-        grid-template-columns: 1fr;
-
-        text-align: center;
-
-        padding-top: 55px;
+        padding-top: 35px;
       }
 
-      .hero-description {
-        margin-left: auto;
-        margin-right: auto;
+      .main-logo {
+        width: 100%;
+        max-height: 430px;
       }
 
-      .hero-buttons {
-        justify-content: center;
+      .brand img {
+        width: 45px;
+        height: 45px;
       }
 
-      .hero-logo {
-        margin: auto;
-
-        width: min(100%, 560px);
-      }
-
-      .hero-visual {
-        order: -1;
-      }
-
-      .image-card {
-        max-width: 430px;
-      }
-
-      .logo-showcase,
-      .booking,
-      .location {
-        grid-template-columns: 1fr;
-      }
-
-      .services {
-        grid-template-columns:
-          repeat(2, 1fr);
-      }
-    }
-
-    @media (max-width: 650px) {
-
-      .navbar {
-        min-height: 66px;
-      }
-
-      .brand-logo {
-        width: 40px;
-        height: 40px;
-      }
-
-      .brand-name {
+      .brand-title {
         font-size: 15px;
       }
 
-      .brand-sub {
-        font-size: 8px;
-      }
-
-      nav a:not(.nav-button) {
-        display: none;
-      }
-
-      .hero {
-        min-height: auto;
-
-        padding:
-          45px 0 70px;
-      }
-
-      .location-badge {
-        font-size: 9px;
-      }
-
-      .hero-logo {
-        width: 105%;
-        margin-left: -2.5%;
-      }
-
-      .hero-title {
-        font-size: 27px;
-      }
-
-      .hero-description {
-        font-size: 13px;
-      }
-
-      .hero-buttons {
-        display: grid;
-        grid-template-columns: 1fr;
-      }
-
-      .button {
-        width: 100%;
-      }
-
-      .stats {
-        grid-template-columns: 1fr;
-
-        margin-top: 0;
-      }
-
-      .stat {
-        border-right: 0;
-
-        border-bottom:
-          1px solid rgba(244,185,40,.12);
-      }
-
-      .stat:last-child {
-        border-bottom: 0;
-      }
-
-      section {
-        padding: 70px 0;
-      }
-
-      .services {
-        grid-template-columns: 1fr;
-      }
-
-      .form-row {
-        grid-template-columns: 1fr;
-        gap: 0;
-      }
-
-      .booking-info,
-      .booking-form {
-        padding: 24px 20px;
-      }
-
-      .location-card {
-        padding: 25px 20px;
-      }
-
-      .floating-wa {
-        right: 15px;
-        bottom: 15px;
-
-        padding: 13px 16px;
+      .nav-btn {
+        padding: 11px 14px;
+        font-size: 12px;
       }
     }
-
   </style>
 </head>
 
 <body>
 
-  <div class="glow glow-1"></div>
-  <div class="glow glow-2"></div>
+<header>
+  <div class="nav">
 
-  <!-- =========================
-       NAVBAR
-  ========================== -->
+    <a href="#" class="brand">
 
-  <header>
+      <!-- LOGO BLORONG -->
+      <img
+        src="1000195847_2.png"
+        alt="Logo Blorong"
+      >
 
-    <div class="navbar">
-
-      <a href="#" class="brand">
-
-        <img
-          src="1000195847_2.png"
-          class="brand-logo"
-          alt="Logo Blorong"
-        >
-
-        <div>
-          <div class="brand-name">
-            BLORONG
-          </div>
-
-          <div class="brand-sub">
-            Seni Bantengan Kreasi
-          </div>
-        </div>
-
-      </a>
-
-      <nav>
-
-        <a href="#tentang">
-          Tentang
-        </a>
-
-        <a href="#layanan">
-          Layanan
-        </a>
-
-        <a href="#lokasi">
-          Lokasi
-        </a>
-
-        <a
-          href="https://wa.me/6285606366905?text=Halo%20Admin%20Seni%20Bantengan%20Kreasi%20Blorong%2C%20saya%20ingin%20booking%20job%20pentas."
-          target="_blank"
-          class="nav-button"
-        >
-          Booking / WA Admin
-        </a>
-
-      </nav>
-
-    </div>
-
-  </header>
-
-
-  <!-- =========================
-       HERO
-  ========================== -->
-
-  <main>
-
-    <section class="hero">
-
-      <div class="hero-content">
-
-        <div class="location-badge">
-          <span class="location-dot">📍</span>
-          MBENDO • SUKOLILO • NJABUNG
-        </div>
-
-        <!-- LOGO UTAMA -->
-        <img
-          src="1000195847_2.png"
-          alt="Seni Bantengan Kreasi Blorong"
-          class="hero-logo"
-        >
-
-        <h1 class="hero-title">
-          Seni Bantengan Kreasi
-          <span>Blorong</span>
-        </h1>
-
-        <p class="hero-description">
-          Paguyuban seni tradisional Bantengan Kreasi Blorong
-          dari Mbendo, Sukolilo, Njabung. Siap memeriahkan
-          hajatan, karnaval, bersih desa, dan berbagai acara budaya.
-        </p>
-
-        <div class="hero-buttons">
-
-          <a
-            class="button button-wa"
-            href="https://wa.me/6285606366905?text=Halo%20Admin%20Bantengan%20Blorong%2C%20saya%20ingin%20bertanya%20info%20job."
-            target="_blank"
-          >
-            💬 WhatsApp Job / Admin
-          </a>
-
-          <a
-            class="button button-gold"
-            href="https://maps.app.goo.gl/9KEi9cWq8eG6L85s6"
-            target="_blank"
-          >
-            🗺️ Buka Lokasi Maps
-          </a>
-
-          <a
-            class="button button-outline"
-            href="#booking"
-          >
-            📋 Form Pemesanan
-          </a>
-
-        </div>
-
+      <div>
+        <div class="brand-title">BLORONG</div>
+        <div class="brand-sub">SENI BANTENGAN KREASI</div>
       </div>
 
+    </a>
 
-      <!-- EMBLEM -->
-      <div class="hero-visual">
+    <a
+      href="https://wa.me/6285606366905?text=Halo%20Admin%20Seni%20Bantengan%20Kreasi%20Blorong%2C%20saya%20ingin%20booking%20job%20pentas"
+      target="_blank"
+      class="nav-btn"
+    >
+      Booking / WA Admin
+    </a>
 
-        <div class="image-card">
+  </div>
+</header>
 
-          <div class="image-card-inner">
+<main>
 
-            <img
-              src="1000225831_2.png"
-              alt="Emblem Seni Bantengan Kreasi Blorong"
-              class="main-emblem"
-            >
+  <section class="hero">
 
-          </div>
-
-          <div class="image-label">
-
-            <span>
-              BLORONG • KREASI
-            </span>
-
-            <span>
-              2026
-            </span>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- =========================
-         STATS
-    ========================== -->
-
-    <div class="stats">
-
-      <div class="stat">
-
-        <div class="stat-number">
-          BLORONG
-        </div>
-
-        <div class="stat-label">
-          Nama Kesenian
-        </div>
-
-      </div>
-
-      <div class="stat">
-
-        <div class="stat-number">
-          MBENDO
-        </div>
-
-        <div class="stat-label">
-          Wilayah
-        </div>
-
-      </div>
-
-      <div class="stat">
-
-        <div class="stat-number">
-          BOOKING
-        </div>
-
-        <div class="stat-label">
-          Job Pentas
-        </div>
-
-      </div>
-
-    </div>
-
-
-    <!-- =========================
-         TENTANG
-    ========================== -->
-
-    <section id="tentang">
-
-      <div class="section-header">
-
-        <span class="section-kicker">
-          Profil Kesenian
-        </span>
-
-        <h2 class="section-title">
-          Mengenal
-          <span>Blorong</span>
-        </h2>
-
-        <p class="section-description">
-          Seni Bantengan Kreasi Blorong menghadirkan
-          pertunjukan tradisional dengan konsep yang
-          meriah, energik dan tetap membawa nuansa
-          budaya Jawa Timur.
-        </p>
-
-      </div>
-
-
-      <!-- LOGO SHOWCASE -->
-
-      <div class="logo-showcase">
-
-        <div class="logo-panel">
-
-          <img
-            src="1000225814_2.jpg"
-            alt="Logo Blorong"
-          >
-
-        </div>
-
-        <div class="logo-panel small">
-
-          <img
-            src="1000195847_2.png"
-            alt="Logo Seni Bantengan Kreasi Blorong"
-          >
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- =========================
-         LAYANAN
-    ========================== -->
-
-    <section id="layanan">
-
-      <div class="section-header">
-
-        <span class="section-kicker">
-          Layanan Job
-        </span>
-
-        <h2 class="section-title">
-          Siap Meramaikan
-          <span>Acara Anda</span>
-        </h2>
-
-        <p class="section-description">
-          Hubungi admin untuk menanyakan jadwal,
-          lokasi, dan ketersediaan job pentas.
-        </p>
-
-      </div>
-
-
-      <div class="services">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            🎭
-          </div>
-
-          <h3>
-            Pertunjukan Bantengan
-          </h3>
-
-          <p>
-            Penampilan Seni Bantengan Kreasi Blorong
-            dengan konsep pertunjukan yang meriah
-            dan penuh energi.
-          </p>
-
-        </div>
-
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            🎉
-          </div>
-
-          <h3>
-            Hajatan & Pernikahan
-          </h3>
-
-          <p>
-            Cocok untuk memeriahkan hajatan,
-            pernikahan, khitanan dan acara keluarga.
-          </p>
-
-        </div>
-
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            🏮
-          </div>
-
-          <h3>
-            Karnaval & Pawai
-          </h3>
-
-          <p>
-            Mengisi karnaval, pawai budaya dan
-            kegiatan masyarakat dengan pertunjukan
-            Bantengan.
-          </p>
-
-        </div>
-
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            🌾
-          </div>
-
-          <h3>
-            Bersih Desa
-          </h3>
-
-          <p>
-            Siap menjadi bagian dari kegiatan
-            budaya, bersih desa dan acara adat
-            masyarakat.
-          </p>
-
-        </div>
-
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            🔥
-          </div>
-
-          <h3>
-            Hiburan Rakyat
-          </h3>
-
-          <p>
-            Pertunjukan untuk berbagai event
-            masyarakat dan hiburan rakyat.
-          </p>
-
-        </div>
-
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            📞
-          </div>
-
-          <h3>
-            Booking Job
-          </h3>
-
-          <p>
-            Konsultasikan tanggal, lokasi acara
-            dan kebutuhan pentas langsung kepada
-            admin.
-          </p>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- =========================
-         BOOKING
-    ========================== -->
-
-    <section id="booking">
-
-      <div class="section-header">
-
-        <span class="section-kicker">
-          Booking & Job Pentas
-        </span>
-
-        <h2 class="section-title">
-          Pesan Pertunjukan
-          <span>Blorong</span>
-        </h2>
-
-        <p class="section-description">
-          Isi detail acara di bawah. Setelah dikirim,
-          WhatsApp akan terbuka otomatis dengan format
-          pesan yang sudah disiapkan.
-        </p>
-
-      </div>
-
-
-      <div class="booking">
-
-        <!-- INFO -->
-
-        <div class="booking-info">
-
-          <h3>
-            Hubungi Admin
-          </h3>
-
-          <p>
-            Untuk mengecek jadwal kosong, lokasi acara,
-            harga dan kesepakatan job pentas,
-            silakan hubungi admin melalui WhatsApp.
-          </p>
-
-          <div class="wa-number">
-
-            <small>
-              WhatsApp Job / Admin
-            </small>
-
-            <strong>
-              +62 856-0636-6905
-            </strong>
-
-          </div>
-
-          <a
-            href="https://wa.me/6285606366905?text=Halo%20Admin%20Seni%20Bantengan%20Kreasi%20Blorong%2C%20saya%20ingin%20booking%20job%20pentas."
-            target="_blank"
-            class="button button-wa"
-            style="width:100%;"
-          >
-            💬 Chat WhatsApp Admin
-          </a>
-
-        </div>
-
-
-        <!-- FORM -->
-
-        <div class="booking-form">
-
-          <form id="bookingForm">
-
-            <div class="form-row">
-
-              <div class="form-group">
-
-                <label for="nama">
-                  Nama Pemesan / Panitia
-                </label>
-
-                <input
-                  type="text"
-                  id="nama"
-                  placeholder="Nama Anda"
-                  required
-                >
-
-              </div>
-
-
-              <div class="form-group">
-
-                <label for="acara">
-                  Jenis Acara
-                </label>
-
-                <select id="acara">
-
-                  <option>
-                    Hajatan / Pernikahan / Khitanan
-                  </option>
-
-                  <option>
-                    Karnaval / Pawai Budaya
-                  </option>
-
-                  <option>
-                    Bersih Desa / Acara Adat
-                  </option>
-
-                  <option>
-                    Hiburan Rakyat / Event
-                  </option>
-
-                </select>
-
-              </div>
-
-            </div>
-
-
-            <div class="form-group">
-
-              <label for="tanggal">
-                Tanggal & Lokasi Acara
-              </label>
-
-              <input
-                type="text"
-                id="tanggal"
-                placeholder="Contoh: 25 Desember 2026 - Jabung"
-                required
-              >
-
-            </div>
-
-
-            <div class="form-group">
-
-              <label for="catatan">
-                Catatan Tambahan
-              </label>
-
-              <textarea
-                id="catatan"
-                placeholder="Contoh: acara malam hari, perkiraan jam pentas, dll."
-              ></textarea>
-
-            </div>
-
-
-            <button
-              type="submit"
-              class="button button-gold submit"
-            >
-              🚀 Kirim Detail ke WhatsApp
-            </button>
-
-          </form>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- =========================
-         LOKASI
-    ========================== -->
-
-    <section id="lokasi">
-
-      <div class="section-header">
-
-        <span class="section-kicker">
-          Lokasi
-        </span>
-
-        <h2 class="section-title">
-          Temukan
-          <span>Blorong</span>
-        </h2>
-
-      </div>
-
-
-      <div class="location">
-
-        <div class="location-card">
-
-          <h3>
-            Mbendo, Sukolilo, Njabung
-          </h3>
-
-          <p>
-            Buka titik lokasi melalui Google Maps
-            menggunakan tombol di bawah.
-          </p>
-
-          <div class="location-address">
-            📍 Mbendo • Sukolilo • Njabung
-          </div>
-
-          <br>
-
-          <a
-            href="https://maps.app.goo.gl/9KEi9cWq8eG6L85s6"
-            target="_blank"
-            class="button button-gold"
-          >
-            🗺️ Buka Google Maps
-          </a>
-
-        </div>
-
-
-        <div class="location-image">
-
-          <img
-            src="1000225831_2.png"
-            alt="Seni Bantengan Kreasi Blorong"
-          >
-
-        </div>
-
-      </div>
-
-    </section>
-
-  </main>
-
-
-  <!-- =========================
-       FLOATING WHATSAPP
-  ========================== -->
-
-  <a
-    href="https://wa.me/6285606366905?text=Halo%20Admin%20Bantengan%20Blorong%2C%20saya%20ingin%20bertanya%20info%20job."
-    target="_blank"
-    class="floating-wa"
-  >
-    💬 WA Admin
-  </a>
-
-
-  <!-- =========================
-       FOOTER
-  ========================== -->
-
-  <footer>
-
+    <!-- LOGO UTAMA YANG KAMU KIRIM -->
     <img
       src="1000195847_2.png"
-      alt="Blorong"
-      class="footer-logo"
+      alt="Seni Bantengan Kreasi Blorong"
+      class="main-logo"
     >
 
-    <div class="footer-title">
-      Seni Bantengan Kreasi Blorong
+    <div class="location">
+      📍 MBENDO • SUKOLILO • NJABUNG
     </div>
 
+    <h1>
+      SENI BANTENGAN KREASI
+      <span>BLORONG</span>
+    </h1>
+
     <p>
-      Mbendo • Sukolilo • Njabung
+      Paguyuban seni tradisional Bantengan Kreasi Blorong
+      dari Mbendo, Sukolilo, Njabung. Siap memeriahkan
+      hajatan, karnaval, bersih desa, dan berbagai acara budaya.
     </p>
 
-    <p style="margin-top:8px;">
-      WhatsApp Admin:
-      +62 856-0636-6905
+    <div class="buttons">
+
+      <a
+        class="btn wa"
+        href="https://wa.me/6285606366905?text=Halo%20Admin%20Bantengan%20Blorong%2C%20saya%20ingin%20booking%20pentas"
+        target="_blank"
+      >
+        💬 WhatsApp Job / Admin
+      </a>
+
+      <a
+        class="btn maps"
+        href="https://maps.app.goo.gl/9KEi9cWq8eG6L85s6"
+        target="_blank"
+      >
+        🗺️ Buka Lokasi Maps
+      </a>
+
+      <a class="btn form" href="#kontak">
+        📋 Form Pemesanan
+      </a>
+
+    </div>
+
+  </section>
+
+  <section id="tentang">
+
+    <div class="tag">PROFIL KESENIAN</div>
+
+    <h2 class="section-title">
+      Seni Bantengan Kreasi Blorong
+    </h2>
+
+    <p class="section-desc">
+      Menghadirkan pertunjukan seni Bantengan yang bersemangat,
+      terkoordinasi, dan penuh nuansa tradisi Jawa Timur.
     </p>
 
-    <p style="margin-top:18px; opacity:.55;">
-      © 2026 Seni Bantengan Kreasi Blorong
+    <!-- EMBLEM -->
+    <div class="emblem-card">
+
+      <img
+        src="1000225831_2.png"
+        alt="Emblem Seni Bantengan Kreasi Blorong"
+      >
+
+      <div class="emblem-text">
+        BLORONG • KREASI
+      </div>
+
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>🎭 Pertunjukan Bantengan</h3>
+        <p>
+          Penampilan khas Bantengan Kreasi Blorong
+          dengan iringan musik tradisional dan atraksi
+          panggung yang meriah.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🎉 Layanan Job Acara</h3>
+        <p>
+          Melayani pentas untuk hajatan, pernikahan,
+          khitanan, karnaval, pawai budaya,
+          bersih desa, dan hiburan rakyat.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>📞 Admin Resmi</h3>
+        <p>
+          Hubungi admin WhatsApp untuk cek jadwal,
+          lokasi acara, dan kesepakatan job pentas.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- LOGO BANNER -->
+    <div class="banner">
+
+      <img
+        src="1000225814_2.jpg"
+        alt="Logo Blorong"
+      >
+
+    </div>
+
+  </section>
+
+  <section id="kontak">
+
+    <div class="tag">BOOKING & JOB PENTAS</div>
+
+    <h2 class="section-title">
+      Hubungi Admin
+    </h2>
+
+    <p class="section-desc">
+      Untuk booking pentas atau menanyakan jadwal,
+      langsung hubungi WhatsApp admin.
     </p>
 
-  </footer>
+    <div class="contact">
 
+      <h3>WhatsApp Job / Admin</h3>
 
-  <!-- =========================
-       JAVASCRIPT
-  ========================== -->
+      <div class="number">
+        +62 856-0636-6905
+      </div>
 
-  <script>
+      <a
+        class="btn wa"
+        href="https://wa.me/6285606366905?text=Halo%20Admin%20Bantengan%20Blorong%2C%20saya%20ingin%20booking%20pentas"
+        target="_blank"
+      >
+        💬 Chat WhatsApp Admin
+      </a>
 
-    const form = document.getElementById("bookingForm");
+    </div>
 
-    form.addEventListener("submit", function(event) {
+  </section>
 
-      event.preventDefault();
+  <section id="lokasi">
 
-      const nama =
-        document.getElementById("nama").value.trim();
+    <div class="tag">LOKASI</div>
 
-      const acara =
-        document.getElementById("acara").value;
+    <h2 class="section-title">
+      Mbendo, Sukolilo, Njabung
+    </h2>
 
-      const tanggal =
-        document.getElementById("tanggal").value.trim();
+    <p class="section-desc">
+      Buka titik lokasi melalui Google Maps.
+    </p>
 
-      const catatan =
-        document.getElementById("catatan").value.trim();
+    <br>
 
+    <a
+      class="btn maps"
+      href="https://maps.app.goo.gl/9KEi9cWq8eG6L85s6"
+      target="_blank"
+    >
+      📍 Buka Google Maps
+    </a>
 
-      let pesan =
-        "Halo Admin *Seni Bantengan Kreasi Blorong*, saya ingin booking job pentas.%0A%0A";
+  </section>
 
-      pesan +=
-        "*Nama Pemesan:* " +
-        encodeURIComponent(nama) +
-        "%0A";
+</main>
 
-      pesan +=
-        "*Jenis Acara:* " +
-        encodeURIComponent(acara) +
-        "%0A";
+<a
+  class="floating-wa"
+  href="https://wa.me/6285606366905?text=Halo%20Admin%20Bantengan%20Blorong%2C%20saya%20ingin%20bertanya%20info%20job"
+  target="_blank"
+>
+  💬 WA Admin
+</a>
 
-      pesan +=
-        "*Tanggal & Lokasi:* " +
-        encodeURIComponent(tanggal) +
-        "%0A";
-
-      if (catatan !== "") {
-
-        pesan +=
-          "*Catatan:* " +
-          encodeURIComponent(catatan) +
-          "%0A";
-
-      }
-
-
-      const nomor =
-        "6285606366905";
-
-
-      const url =
-        "https://wa.me/" +
-        nomor +
-        "?text=" +
-        pesan;
-
-
-      window.open(
-        url,
-        "_blank"
-      );
-
-    });
-
-  </script>
+<footer>
+  <strong>Seni Bantengan Kreasi Blorong</strong>
+  <br>
+  Mbendo • Sukolilo • Njabung
+  <br><br>
+  WhatsApp Admin: +62 856-0636-6905
+</footer>
 
 </body>
 </html>
